@@ -1,0 +1,16 @@
+model,checkpoint,dataset,overall_accuracy_pct,correct_queries,total_queries,runtime_seconds
+baseline,checkpoints/baseline.pt,test_id_128,26.152702032721862,3165,12102,0.5748767852783203
+baseline,checkpoints/baseline.pt,test_ood_256,15.421524474935811,3664,23759,1.638159990310669
+baseline,checkpoints/baseline.pt,test_ood_512,10.838039014373717,5067,46752,2.2648868560791016
+baseline,checkpoints/baseline.pt,stress_gap_512,9.653249695068828,4432,45912,2.3109498023986816
+baseline,checkpoints/baseline.pt,stress_overwrite_512,9.85985553008348,4559,46238,3.0383641719818115
+proposed,checkpoints/proposed.pt,test_id_128,34.91158486200628,4225,12102,0.6053645610809326
+proposed,checkpoints/proposed.pt,test_ood_256,29.256281830043356,6951,23759,1.2378952503204346
+proposed,checkpoints/proposed.pt,test_ood_512,27.47262149212868,12844,46752,2.5004336833953857
+proposed,checkpoints/proposed.pt,stress_gap_512,26.404861474124413,12123,45912,2.4025368690490723
+proposed,checkpoints/proposed.pt,stress_overwrite_512,26.365759764695703,12191,46238,2.396967649459839
+ablation,checkpoints/ablation.pt,test_id_128,35.47347545860188,4293,12102,0.6174905300140381
+ablation,checkpoints/ablation.pt,test_ood_256,28.397659834168103,6747,23759,1.2123959064483643
+ablation,checkpoints/ablation.pt,test_ood_512,21.60335386721424,10100,46752,2.637369155883789
+ablation,checkpoints/ablation.pt,stress_gap_512,20.295347621536852,9318,45912,2.3801934719085693
+ablation,checkpoints/ablation.pt,stress_overwrite_512,20.829188113672735,9631,46238,2.3715004920959473

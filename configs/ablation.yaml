@@ -1,0 +1,13 @@
+seed: 42
+batch_size: 16
+lr: 0.001
+weight_decay: 0.01
+epochs: 30
+max_steps: 300
+
+d_model: 32
+n_layer: 1
+d_state: 8
+expand: 2
+d_conv: 4
+num_classes: 5
