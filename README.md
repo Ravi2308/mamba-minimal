@@ -6,6 +6,7 @@ Models:
 * model_new.py -> Modified Mamba architecture
 * model_ablation.py -> Modified Mamba architecture for ablation 
 
+![Modified Model Architecture](images/modified.png)
 
 ## Experiment
 
