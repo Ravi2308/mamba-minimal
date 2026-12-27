@@ -8,6 +8,14 @@ Models:
 
 ![Modified Model Architecture](images/modified.png)
 
+## Overall Query Accuracy (%)
+
+| Run      | ID_128 | OOD_256 | OOD_512 | Stress_Gap_512 | Stress_OW_512 |
+|:---------|-------:|--------:|--------:|---------------:|--------------:|
+| Baseline | 26.15  | 15.40   | 10.84   | 9.65           | 9.86          |
+| Proposed | 34.91  | **29.26** | **27.47** | **26.40** | **26.37** |
+| Ablation | **35.47** | 28.40 | 21.60 | 20.30 | 20.83 |
+
 ## Experiment
 
 See [experiment.ipynb](experiment.ipynb) for running the experiments.
