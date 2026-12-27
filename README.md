@@ -19,4 +19,7 @@ The experiments are run on cpu. Google Colab is used for the resources. Please u
 
 No external library install is needed for the google colab.
 
+## AI Use Declaration
+
+AI models were used to assist in completing this assignment. However, all outputs were verified by the author, who takes full responsibility for any errors or inaccuracies.
 
